@@ -11,7 +11,7 @@
   "s_type"   : "string",      // 发送方 如 web 或 ios
   "action" : "string",      // 业务类型
    
-  #以下为可选项 
+  #以下为可选项 具体以业务场景为准
   "u_id"    : "string",      // 接收人 wxid_zj2cahpwzgie12
   "content":"",	//
   "[other params]"   : "string[]",    // 其它
