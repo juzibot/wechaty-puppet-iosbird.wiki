@@ -6,10 +6,10 @@
     
   #以下五个为必填项
   "id"   : "string",      // iOS终端微信id
-  "type"  : "string",      // 标识消息来源 如 web 或 ios
-  "to_type"     : "string",      // 消息ID
-  "s_type"   : "number",      // 消息类型()
-  "action" : "number",      // 发送时间
+  "type"  : "string",      // 标识原始消息来源 如 web 或 ios
+  "to_type"     : "string",      // 接收方 如 web 或 ios
+  "s_type"   : "string",      // 发送方 如 web 或 ios
+  "action" : "string",      // 业务类型
    
   #以下为可选项 
   "u_id"    : "string",      // 接收人 wxid_zj2cahpwzgie12
