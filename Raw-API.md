@@ -241,6 +241,6 @@ iOS 端使用使用 wxid 建立与 ws 服务器的连接
 	}],
 	"type": "ios",
 	"action": "user_list"
-}```
+}
 
 ```
