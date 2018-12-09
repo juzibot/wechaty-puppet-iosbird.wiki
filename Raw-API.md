@@ -6,7 +6,9 @@ web	<->	ws服务器	<->	ios终端
 
 web 端使用 crm 账号密码登录网页后，建立与 ws 服务器的连接
 
-iOS	端使用使用 wxid 建立与 ws 服务器的连接
+iOS 端使用使用 wxid 建立与 ws 服务器的连接
+
+以下为基础协议
 
 ```javascript
 {
