@@ -168,7 +168,6 @@
 ### 获取联系人列表（不包含头像信息）
 ```javascript
 {
-	"action": "chat",
 	"id": "1",
 	"type": "web",
 	"action": "gain_user_list"
@@ -177,7 +176,6 @@
 ### 获取头像信息
 ```javascript
 {
-	"action": "chat",
 	"id": "1",
 	"type": "web",
 	"action": "avatar_list"
