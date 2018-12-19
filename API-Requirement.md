@@ -1,3 +1,36 @@
+# V1 Requirement
+
+##### Contact
+* Get Contact
+* Search Contact
+* Add Contact
+* Accept Contact Add
+
+##### Room
+* Get Room Member list
+* Create Room
+* Add Contact into Room
+* Invite Contact into Room
+* Quit Room
+* Remove Contact from Room
+* Set Room Name
+
+##### Message
+* Send Text Message
+* Send Image Message
+* Send Voice Message
+
+##### Push Message
+* Text Message
+* Image Message
+* Voice Message
+* Member Join Room Event
+* Member Leave Room Event
+* Room Name Change Event
+* Contact Add Event
+
+# Full List
+
 ## Contact
 
 * Get Contact
@@ -39,37 +72,6 @@
 * Video Message
 * Url Message
 * File
-* Member Join Room Event
-* Member Leave Room Event
-* Room Name Change Event
-* Contact Add Event
-
-## V1 Requirement
-
-##### Contact
-* Get Contact
-* Search Contact
-* Add Contact
-* Accept Contact Add
-
-##### Room
-* Get Room Member list
-* Create Room
-* Add Contact into Room
-* Invite Contact into Room
-* Quit Room
-* Remove Contact from Room
-* Set Room Name
-
-##### Message
-* Send Text Message
-* Send Image Message
-* Send Voice Message
-
-##### Push Message
-* Text Message
-* Image Message
-* Voice Message
 * Member Join Room Event
 * Member Leave Room Event
 * Room Name Change Event
