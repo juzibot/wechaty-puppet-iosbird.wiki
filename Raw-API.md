@@ -161,6 +161,39 @@
 }
 ```
 
+### 拉人入群调用示例
+```javascript
+{
+	"action": "add_group_mem",
+	"u_id": "4988871509@chatroom",
+	"wxids": "wxid_atjcz7dvaxn422$shoujimaike4201"
+}
+```
+### 踢人
+```javascript
+{
+	"action": "del_group_mem",
+	"u_id": "4988871509@chatroom",
+	"wxids": "wxid_atjcz7dvaxn422$shoujimaike4201"
+}
+```
+### 进群消息通知示例
+```javascript
+{
+	"action": "chat",
+	"to_type": "web",
+	"s_type": "ios",
+	"id": "wxid_atjcz7dvaxn422",
+	"content": "\"天长地久\"邀请\"童心\"加入了群聊",
+	"m_type": "10000",
+	"mem_id": "wxid_atjcz7dvaxn422$",
+	"u_id": "4988871509@chatroom",
+	"type": "ios",
+	"name": "系统消息"
+}
+```
+
+
 
 # 联系人
 
