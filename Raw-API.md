@@ -88,6 +88,24 @@
 }
 ```
 
+### 修改群名称消息
+
+```javascript
+{
+    "action": "chat",
+    "to_type": "web",
+    "s_type": "ios",
+    "id": "wxid_tdax1huk5hgs12",
+    "content": "你修改群名为“直播三群1”",
+    "m_type": "10000",
+    "cnt_type": 10000,
+    "u_id": "8744001955@chatroom",
+    "mem_id": "wxid_tdax1huk5hgs12$",
+    "type": "ios",
+    "name": "系统消息"
+}
+```
+
 
 
 ## ios 端收到im消息后上报格式
