@@ -38,22 +38,6 @@
 
 - 搜索`wechaty`包，并安装
 
-## 修改host
-
-- 使用Cydia安装Openssh
-
-- 通过爱思助手工具箱中的`打开SSH通道`开启ssh
-
-![image](https://user-images.githubusercontent.com/17776713/49985360-9d173d00-ffa6-11e8-9ade-890a01e572cc.png)
-
-- 使用xsehll或其他远程连接工具连接ssh
-
-- 在/etc/hosts中添加
-
-```
-54.222.159.240	blackbirdsocket.51talk.com
-```
-
 ## 查看是否成功并获取微信ID
 
 打开微信，点击右下角的`我`,在顶层出现`Terminal`和`微信ID`.
